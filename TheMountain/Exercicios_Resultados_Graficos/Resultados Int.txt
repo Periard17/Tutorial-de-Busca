@@ -1,0 +1,242 @@
+♦ Cenario 1: Elemento no inicio(melhor caso para interrupção)
+
+============================================================
+Tamanho do vetor: 1000
+Elemento procurado: 5
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 1000
+Tempo 5.6µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(4)
+Operações: 5
+Tempo 300ns
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 995 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 100000
+Elemento procurado: 5
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 100000
+Tempo 100ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(4)
+Operações: 5
+Tempo 200ns
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 99995 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+============================================================
+Tamanho do vetor: 1000000
+Elemento procurado: 5
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 1000000
+Tempo 400ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(4)
+Operações: 5
+Tempo 200ns
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 999995 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+ ♦ Cenario 2: Elemento no meio do vetor
+
+============================================================
+Tamanho do vetor: 1000
+Elemento procurado: 500
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 1000
+Tempo 100ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(499)
+Operações: 500
+Tempo 500ns
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 500 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+============================================================
+Tamanho do vetor: 100000
+Elemento procurado: 50000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 100000
+Tempo 100ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(49999)
+Operações: 50000
+Tempo 54.4µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 50000 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+============================================================
+Tamanho do vetor: 1000000
+Elemento procurado: 500000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 1000000
+Tempo 12.6µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(499999)
+Operações: 500000
+Tempo 386µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 500000 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+ ♦ Cenario 3: Elemento no final do vetor
+
+============================================================
+Tamanho do vetor: 1000
+Elemento procurado: 1000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 1000
+Tempo 200ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(999)
+Operações: 1000
+Tempo 1µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+============================================================
+Tamanho do vetor: 100000
+Elemento procurado: 100000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 100000
+Tempo 100ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(99999)
+Operações: 100000
+Tempo 87.3µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+============================================================
+Tamanho do vetor: 1000000
+Elemento procurado: 1000000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 1000000
+Tempo 300ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: Some(999999)
+Operações: 1000000
+Tempo 704.6µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+ ♦ Cenario 4:Elemento não existe no vetor )
+
+============================================================
+Tamanho do vetor: 1000
+Elemento procurado: -1
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 1000
+Tempo 100ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: None
+Operações: 1000
+Tempo 700ns
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+============================================================
+Tamanho do vetor: 100000
+Elemento procurado: -1
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 100000
+Tempo 100ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: None
+Operações: 100000
+Tempo 78.3µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+============================================================
+Tamanho do vetor: 1000000
+Elemento procurado: -1
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Resultado: None
+Operações: 1000000
+Tempo 200ns
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Resultado: None
+Operações: 1000000
+Tempo 668.2µs

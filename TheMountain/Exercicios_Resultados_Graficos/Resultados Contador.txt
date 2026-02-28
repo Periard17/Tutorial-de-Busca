@@ -1,0 +1,249 @@
+♦ Cenario 1: Elemento no inicio(melhor caso para interrupção)
+
+============================================================
+Tamanho do vetor: 1000
+Elemento procurado: 5
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 1
+Operações: 1000
+Tempo 4.7µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:Some(4)
+Operações: 5
+Tempo 300ns
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 995 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 100000
+Elemento procurado: 5
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 1
+Operações: 100000
+Tempo 210.8µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:Some(4)
+Operações: 5
+Tempo 700ns
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 99995 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 1000000
+Elemento procurado: 5
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 1
+Operações: 1000000
+Tempo 1.6533ms
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:Some(4)
+Operações: 5
+Tempo 800ns
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 999995 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+ ♦ Cenario 2: Elemento no meio do vetor
+
+============================================================
+Tamanho do vetor: 1000
+Elemento procurado: 500
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 1
+Operações: 1000
+Tempo 6.4µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:Some(499)
+Operações: 500
+Tempo 2.1µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 500 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 100000
+Elemento procurado: 50_000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 0
+Operações: 100000
+Tempo 203.2µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:None
+Operações: 100000
+Tempo 146µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 1000000
+Elemento procurado: 500_000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 0
+Operações: 1000000
+Tempo 1.601ms
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:None
+Operações: 1000000
+Tempo 1.5513ms
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+ ♦ Cenario 3: Elemento no final do vetor
+
+============================================================
+Tamanho do vetor: 1000
+Elemento procurado: 1_000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 0
+Operações: 1000
+Tempo 1.3µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:None
+Operações: 1000
+Tempo 1.2µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 100000
+Elemento procurado: 100_000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 0
+Operações: 100000
+Tempo 177.3µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:None
+Operações: 100000
+Tempo 163.1µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 1000000
+Elemento procurado: 1_000_000
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 0
+Operações: 1000000
+Tempo 1.4746ms
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:None
+Operações: 1000000
+Tempo 1.4573ms
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+ ♦ Cenario 4:Elemento não existe no vetor )
+
+============================================================
+Tamanho do vetor: 1000
+Elemento procurado: -1
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 0
+Operações: 1000
+Tempo 38.6µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:None
+Operações: 1000
+Tempo 16.4µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 100000
+Elemento procurado: -1
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 0
+Operações: 100000
+Tempo 179.5µs
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:None
+Operações: 100000
+Tempo 132.8µs
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo com interrupção foi mais rápido
+============================================================
+
+============================================================
+Tamanho do vetor: 1000000
+Elemento procurado: -1
+------------------------------------------------------------
+
+ ◙ BUSCA SEQUENCIAL SIMPLES:
+Contador: 0
+Operações: 1000000
+Tempo 1.724ms
+
+ ◙ BUSCA SEQUENCIAL COM INTERRUPÇÃO :
+Contador:None
+Operações: 1000000
+Tempo 2.7608ms
+
+ ☻ ANALISE COMPARATIVA:
+Diferença de operações: 0 operações
+Algoritmo simples foi mais rápido(provavelmente devido à variação)
+============================================================
+
+ ☻ Experimento Concluído! ☻
